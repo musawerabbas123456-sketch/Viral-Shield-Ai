@@ -1,0 +1,8 @@
+{
+  "name": "Copy of ViralShield AI",
+  "description": "The definitive luxury intelligence suite for TikTok creators. Pre-upload compliance auditing, viral growth engineering, and monetization protection.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
